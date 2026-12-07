@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://coelmx144-wq.github.io/589digital/sitemap.xml
