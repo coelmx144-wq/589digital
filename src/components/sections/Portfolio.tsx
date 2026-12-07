@@ -40,7 +40,7 @@ const conceptProjects: Project[] = [
       "Premium redesign concept for a long-standing Kenai Peninsula auto body shop. Built as part of a sales pitch kit to demonstrate the difference a modern website makes.",
     features: ["Collision repair focus", "Google reviews social proof", "Mobile-first", "Lead capture"],
     status: "Concept",
-    link: "/preview/kenai-auto/",
+    link: "https://local-biz-demos-034210.netlify.app/preview/kenai-auto/",
   },
   {
     title: "Renewal Skincare Studio",
