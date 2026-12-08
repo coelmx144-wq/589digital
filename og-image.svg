@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#c9a96e" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#c9a96e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9a96e"/>
+      <stop offset="50%" stop-color="#d4b682"/>
+      <stop offset="100%" stop-color="#c9a96e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#181818"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+
+  <!-- Subtle frame -->
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#c9a96e" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Brand monogram -->
+  <g transform="translate(96, 96)">
+    <rect x="0" y="0" width="64" height="64" rx="10" fill="#181818" stroke="#c9a96e" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="32" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="url(#gold)" text-anchor="middle">589</text>
+    <text x="80" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="#f8f8f8">Digital</text>
+  </g>
+
+  <!-- Headline -->
+  <g transform="translate(96, 230)">
+    <text font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="500" fill="#f8f8f8" letter-spacing="-1">Websites for</text>
+    <text y="86" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="500" font-style="italic" fill="url(#gold)" letter-spacing="-1">Kenai Peninsula businesses.</text>
+  </g>
+
+  <!-- Subhead -->
+  <g transform="translate(96, 460)">
+    <text font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#b8b8b8">Web design in Soldotna, Alaska — built by Coel Nelson.</text>
+    <text y="34" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#b8b8b8">Service pages, galleries, quote requests, booking links.</text>
+  </g>
+
+  <!-- Footer line -->
+  <g transform="translate(96, 560)">
+    <line x1="0" y1="0" x2="80" y2="0" stroke="#c9a96e" stroke-width="2"/>
+    <text x="100" y="6" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#808080" letter-spacing="2">589DIGITAL@GMAIL.COM</text>
+  </g>
+</svg>
